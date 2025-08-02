@@ -1,6 +1,6 @@
 # TimeSAE: Sparse Decoding for Faithful Explanations of Black-Box Time Series Models
 
-A PyTorch / ([Jax available here](www.google.com)) implementation of TimeSAE, a novel framework for explaining black-box time series models using Sparse Autoencoders with complete functional ANOVA decomposition and temporal convolution layers.
+A PyTorch / ([Jax available here](https://anonymous.4open.science/r/TimeSAE-571D/README.md)) implementation of TimeSAE, a novel framework for explaining black-box time series models using Sparse Autoencoders with complete functional ANOVA decomposition and temporal convolution layers.
 
 <img src="docs/static/images/overview.png" type="application/pdf" width="100%" height="100%" class="mx-auto rounded-xl shadow-md mb-6" />
 
