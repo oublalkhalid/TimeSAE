@@ -1,0 +1,46 @@
+[build-system]
+requires = [
+    "setuptools>=61.0",
+    "wheel"
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timesae"
+version = "1.1.0"
+description = "Explainable AI for black-box models using Sparse Autoencoders"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+authors = [
+    { name = "TimeSAE Team", email = "contact@timesae.org" }
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Explainable AI",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10"
+]
+dependencies = [
+    "numpy>=1.21",
+    "scipy>=1.7",
+    "torch>=1.9",
+    "scikit-learn>=0.24",
+    "pandas>=1.3"
+]
+
+[project.optional-dependencies]
+xai = ["shap>=0.41", "lime>=0.2.0.1"]
+dev = ["pytest", "black", "flake8"]
+
+[project.urls]
+Documentation = "https://github.com/timesae/timesae#readme"
+Source = "https://github.com/timesae/timesae"
+Tracker = "https://github.com/timesae/timesae/issues"
