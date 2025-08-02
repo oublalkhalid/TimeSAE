@@ -43,8 +43,8 @@ A PyTorch / ([Jax available here](https://anonymous.4open.science/r/TimeSAE-571D
 
 - **[2024-06-03]** 🚀 Released model checkpoints for **TimeSAE** (trained on EliteLJ and ETTh1).
 - **[2024-05-04]** Released the **EliteLJ** dataset with annotated explanations.
-- **[2024-05-04]** Added Google Colab for easier use:  
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1YrExev7tkpoU6_6lcZVUb8SPbVz_6i7W?usp=sharing)
+- **[2024-05-04]** Added Google Colab notebooks for easier use:  
+  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1YrExev7tkpoU6_6lcZVUb8SPbVz_6i7W?usp=sharing) see: ``/notebooks/google-colab/``
 - **[2024-05-02]** Initial release of **TimeSAE**.
 - **[2024-04-20]** Completed ablation study on concept masking.
 - **[2024-04-10]** Integrated support for multi-scale feature extraction.
